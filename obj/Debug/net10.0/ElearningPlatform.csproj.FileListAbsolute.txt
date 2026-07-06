@@ -1,0 +1,14 @@
+E:\Program Files\ElearningPlatform\bin\Debug\net10.0\ElearningPlatform.exe
+E:\Program Files\ElearningPlatform\bin\Debug\net10.0\ElearningPlatform.deps.json
+E:\Program Files\ElearningPlatform\bin\Debug\net10.0\ElearningPlatform.runtimeconfig.json
+E:\Program Files\ElearningPlatform\bin\Debug\net10.0\ElearningPlatform.dll
+E:\Program Files\ElearningPlatform\bin\Debug\net10.0\ElearningPlatform.pdb
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\ElearningPlatform.GeneratedMSBuildEditorConfig.editorconfig
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\ElearningPlatform.AssemblyInfoInputs.cache
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\ElearningPlatform.AssemblyInfo.cs
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\ElearningPlatform.csproj.CoreCompileInputs.cache
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\ElearningPlatform.dll
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\refint\ElearningPlatform.dll
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\ElearningPlatform.pdb
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\ElearningPlatform.genruntimeconfig.cache
+E:\Program Files\ElearningPlatform\obj\Debug\net10.0\ref\ElearningPlatform.dll
